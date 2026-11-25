@@ -1,16 +1,16 @@
 {
   "ticker": "ATCH",
   "company": "Atlas Clear Holdings",
-  "reference_date": "2026-11-23",
-  "date": "2026-11-23",
-  "current_price": 0.059,
-  "predicted_return": -0.00190819,
-  "predicted_price": 0.058887,
+  "reference_date": "2026-11-24",
+  "date": "2026-11-24",
+  "current_price": 0.064,
+  "predicted_return": -0.00111902,
+  "predicted_price": 0.063928,
   "direction": "보합 예상",
-  "prediction_strength": 3.82,
+  "prediction_strength": 2.24,
   "model": "GRU",
   "lookback": 60,
   "feature_count": 68,
   "scaler": "StandardScaler",
-  "updated_at": "2026-11-24T06:12:51.835882+00:00"
+  "updated_at": "2026-11-25T04:58:16.546643+00:00"
 }
