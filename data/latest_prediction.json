@@ -3,14 +3,14 @@
   "company": "Atlas Clear Holdings",
   "reference_date": "2026-12-03",
   "date": "2026-12-03",
-  "current_price": 0.0471,
-  "predicted_return": 0.01600108,
-  "predicted_price": 0.047854,
+  "current_price": 0.047,
+  "predicted_return": 0.01652846,
+  "predicted_price": 0.047777,
   "direction": "상승 예상",
-  "prediction_strength": 32.0,
+  "prediction_strength": 33.06,
   "model": "GRU",
   "lookback": 60,
   "feature_count": 68,
   "scaler": "StandardScaler",
-  "updated_at": "2026-12-03T21:39:43.717864+00:00"
+  "updated_at": "2026-12-04T11:09:15.924157+00:00"
 }
