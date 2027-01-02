@@ -4,13 +4,13 @@
   "reference_date": "2026-12-31",
   "date": "2026-12-31",
   "current_price": 0.043,
-  "predicted_return": 0.00771391,
-  "predicted_price": 0.043332,
+  "predicted_return": 0.00840801,
+  "predicted_price": 0.043362,
   "direction": "상승 예상",
-  "prediction_strength": 15.43,
+  "prediction_strength": 16.82,
   "model": "GRU",
   "lookback": 60,
   "feature_count": 68,
   "scaler": "StandardScaler",
-  "updated_at": "2027-01-01T02:59:19.668926+00:00"
+  "updated_at": "2027-01-02T02:47:52.819493+00:00"
 }
